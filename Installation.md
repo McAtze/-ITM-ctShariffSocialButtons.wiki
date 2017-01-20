@@ -14,7 +14,7 @@ If you like to show the facebook counter you had to setup the app_id.
 
 Twitter doesn't support the counters anymore.
 
-    `<?php
+    <?php
     require_once __DIR__.'/vendor/autoload.php';
     use Heise\Shariff\Backend;
 
@@ -56,4 +56,4 @@ Twitter doesn't support the counters anymore.
             }
         }
     }
-    Application::run();`
+    Application::run();
